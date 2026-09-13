@@ -497,8 +497,6 @@ void DisableAllFeatures()
 
     StopSpaceRepeat();
     StopWAutoPress();
-
-    ShowStatusMessage(L"Все функции: ВЫКЛ");
 }
 
 // =============================================================================

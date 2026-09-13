@@ -17,7 +17,7 @@
 
 ## Установка
 
-- Скачайте [ProstoCoords]()
+- Скачайте [ProstoCoords](https://github.com/TheProstoKot/ProstoCoords/releases/tag/v1)
 
 ## Ключевые бинды
 

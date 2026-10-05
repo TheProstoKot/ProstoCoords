@@ -33,4 +33,4 @@
 ## Кастомная настройка
 
 Чтобы настроить под себя нужные функции, нужно будет редактировать код. В нём есть комментарии, так что, надеюсь, вы разберётесь.
-Компиляция кода (mingw): `g++ ProstoCoords.cpp resource.o -o ProstoCoords.exe -municode -mwindows -lshell32 -luser32 -lgdi32`
+Компиляция кода (mingw): `g++ ProstoCoords.cpp resource.o -o ProstoCoords.exe -municode -mwindows -static -static-libgcc -static-libstdc++ -lshell32 -luser32 -lgdi32`

@@ -14,7 +14,7 @@ static const COLORREF CrosshairColor = RGB(255, 0, 0);    // красный
 static const COLORREF TransparentKey = RGB(255, 0, 255);  // magenta (ключ прозрачности)
 
 // -------------------------- Настройки автоповтора Space --------------------
-static const DWORD SpaceRepeatIntervalMs = 20;            // интервал между нажатиями
+static const DWORD SpaceRepeatIntervalMs = 15;            // интервал между нажатиями
 
 // ---------------------- Настройки антиафк -----------------------------
 static const DWORD WAutoPressIntervalMs = 10000;          // пауза между нажатиями (10 сек)
